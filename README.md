@@ -4,7 +4,6 @@
 ---
 
 - 🎓 **Junior** studying Computer Science and doing research at the **University of Minnesota – Twin Cities**
-- 🏗️ Building **[Martinet](https://github.com/90Ismail/martinet)**, a webhook delivery platform where I work through *Designing Data-Intensive Applications* by implementing it myself
 - 🤝 Always open to build. Reach out!
 
 ## 🔭 Topics I'm into
@@ -30,7 +29,6 @@
 | **[HueTime Lamp](https://github.com/90Ismail/HueTime-Lamp-Code-CSE-1012)** | Smart lamp whose LEDs reflect the time and temperature | C++ · Arduino |
 
 ## 🛠️ Tech
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,go,python,ts,kafka,kubernetes,docker,terraform,gcp,linux,git&perline=11" alt="Skills" />
 </p>
