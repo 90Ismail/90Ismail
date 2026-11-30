@@ -7,7 +7,6 @@
 - 🤝 Always open to build. Reach out!
 
 ## 🔭 Topics I'm into
-
 | | |
 |---|---|
 | 🌐 **Distributed systems** | Replication, partitioning, consensus, fault tolerance |
@@ -18,7 +17,6 @@
 | 🍎 **macOS & dev tools** | Small native apps that remove daily friction |
 
 ## 🚀 Featured work
-
 | Project | What it is | Stack |
 |---|---|---|
 | **[Martinet](https://github.com/90Ismail/martinet)** | Webhook platform with my own LSM-tree, stream processor and message queue; events flow via Pub/Sub into BigQuery | C++ · Go · Kafka · K8s · GCP |
@@ -27,7 +25,6 @@
 | **[DeadlockDoctor](https://github.com/90Ismail/DeadlockDoctor)** | Detects deadlocks and recovers by priority instead of killing processes *(MinneHack 2026)* | Python |
 | **[SpeakEz](https://github.com/90Ismail/SpeakEz-web)** | Anonymous voice notes locked to places on the UMN campus | TypeScript |
 | **[HueTime Lamp](https://github.com/90Ismail/HueTime-Lamp-Code-CSE-1012)** | Smart lamp whose LEDs reflect the time and temperature | C++ · Arduino |
-
 ## 🛠️ Tech
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,go,python,ts,kafka,kubernetes,docker,terraform,gcp,linux,git&perline=11" alt="Skills" />
